@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nature Through the Lens</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #020617;
+      --accent: #22c55e;
+      --text: #e5e7eb;
+      --muted: #94a3b8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(180deg, #020617, #0f172a);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    header {
+      text-align: center;
+      padding: 4rem 1.5rem 3rem;
+    }
+
+    header h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    header p {
+      max-width: 720px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .cover {
+      width: 100%;
+      max-height: 420px;
+      overflow: hidden;
+      border-radius: 1.5rem;
+      margin: 2rem auto 3rem;
+      max-width: 1100px;
+    }
+
+    .cover img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 0 auto 4rem;
+      padding: 0 1.5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+    }
+
+    article {
+      background: rgba(2, 6, 23, 0.8);
+      border-radius: 1.25rem;
+      padding: 2rem;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    article:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    article h2 {
+      font-size: 1.3rem;
+      margin-bottom: 0.75rem;
+      color: var(--accent);
+    }
+
+    article p {
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem 3rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    /* Scalability note:
+       - Add more <article> blocks to expand content
+       - Grid adapts automatically to screen size
+       - Styles are centralized using CSS variables */
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Nature Through the Lens</h1>
+    <p>An exploration of landscapes, wildlife, and light — captured in fleeting moments that reveal the quiet beauty of the natural world.</p>
+  </header>
+
+  <div class="cover">
+    <img src="https://cdn-7.nikon-cdn.com/Images/Learn-Explore/Photography-Techniques/2019/Mandy-Lea-D850/Media/Mandy-Lea-D850-Moraine.jpg" alt="Nature photography cover" />
+  </div>
+
+  <main>
+    <article>
+      <h2>The Art of Observation</h2>
+      <p>
+        Nature photography begins with patience. Observing subtle shifts in light, movement, and color allows photographers to capture scenes that feel alive and authentic.
+      </p>
+    </article>
+
+    <article>
+      <h2>Light and Atmosphere</h2>
+      <p>
+        Early mornings and late evenings provide soft, directional light. Mist, shadows, and reflections help transform ordinary landscapes into dramatic visual stories.
+      </p>
+    </article>
+
+    <article>
+      <h2>Wildlife Moments</h2>
+      <p>
+        Photographing animals in their natural habitat requires respect and distance. The most powerful images often come from moments when the subject is completely unaware.
+      </p>
+    </article>
+
+    <article>
+      <h2>Preserving Nature</h2>
+      <p>
+        Beyond aesthetics, nature photography inspires conservation. Images can raise awareness and encourage people to protect fragile ecosystems around the world.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    © 2025 · Nature Photography Article · Designed for scalability
+  </footer>
+
+</body>
+</html>
